@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "releaseVersion": "1.13.0",
+  "scope": "both",
+  "version": "1.13.0",
+  "publishedAt": "2026-11-28T12:44:16.000Z",
+  "notes": "Telegram Web Proxy. Раньше на сервере был один общий доступ к Telegram. Теперь в разделе «Доступы» можно создать несколько персональных доступов и выдать каждому пользователю свои ссылки и QR-коды для MTProto и Telegram Web Proxy. Для каждого доступа можно задать срок действия, ограничить объём трафика или отключить его отдельно. Ссылки и QR-коды также доступны на веб-странице подписки. Для Telegram Web Proxy нужен настроенный HTTPS-домен.\nHTTPS-прокси в XRay. Пригодится на рабочих компьютерах, где ограничена установка программ. Подключение можно настроить через браузерное расширение с поддержкой HTTPS-прокси и авторизации. Через прокси пойдёт трафик браузера. В Bandju можно выбрать порт, выдать каждому пользователю свой логин и пароль и задать срок действия и лимит трафика, как у доступа Telegram.\nKeenetic (бета). Настраивать маршрутизацию домашней сети стало удобнее. В лаунчере можно импортировать профили AmneziaWG на роутер и назначать VPN-подключениям списки доменов и IP-адресов из каталога, по ссылке или вручную. Правила работают на самом роутере и применяются к подключённым устройствам. Через VPS можно направлять только выбранные сайты и сервисы. Так его IP используется там, где действительно нужен VPN.\nРезервные копии. Добавили поддержку настроек и доступов Telegram и HTTPS-прокси.\nИсправления. Исправили ранее обнаруженные ошибки.\nДля новых возможностей Telegram и HTTPS-прокси обновите лаунчер и панель на VPS.",
+  "pub_date": "2026-11-28T12:44:16.000Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.0/Bandju-Panel_1.13.0_windows_x64_setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTWN1cUxiaVkwNjNjdDQyaWg5dGdUN05qenNZUXd1YXR4Wk9LUHFyNjcrZU5iS1FKMmsvTWNheWp0TDdEYlJNN3JKUkdGazMrVmhCckFpbndDWHUzZEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcyNjgyCWZpbGU6QmFuZGp1IFBhbmVsXzEuMTMuMF94NjQtc2V0dXAuZXhlCmhaVFpieXFhR1FzWlk4Q29hRWFSOUptN2VhM244ejdsaWkyM2hRVmNPck9tWDdPRjRaMWpyWGF6Z25kR2lPdHZHQzJydWtWWWYyb3l2Z2xDc1lwSEFnPT0K"
+    },
+    "darwin-aarch64": {
+      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.0/Bandju-Panel_1.13.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTVFzQi9XcjE1RGpZNm10OWE4Mi84RTBhRVhGN1piRDBEZ2xydCsxOU9ROERxdDFpZXBpTkROdHRrMmcyMU15N3R2MzQ5ZEdycUprWUZsUHVqZ0FDM2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcyMzkxCWZpbGU6QmFuZGp1IFBhbmVsLmFwcC50YXIuZ3oKeVArZW9YQ2tCMVBxNXptMTBVTG5IVndIWDI3M3JYL0h2MFNVdHJpM25CVEhOWFdhVG1sNUordEp1ZDFRMWdRaWlzNUZTQWZ2QmErSEUvbmZyQnFhQVE9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.0/Bandju-Panel_1.13.0_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQlRSQXgvN3NWTVFzQi9XcjE1RGpZNm10OWE4Mi84RTBhRVhGN1piRDBEZ2xydCsxOU9ROERxdDFpZXBpTkROdHRrMmcyMU15N3R2MzQ5ZEdycUprWUZsUHVqZ0FDM2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODcyMzkxCWZpbGU6QmFuZGp1IFBhbmVsLmFwcC50YXIuZ3oKeVArZW9YQ2tCMVBxNXptMTBVTG5IVndIWDI3M3JYL0h2MFNVdHJpM25CVEhOWFdhVG1sNUordEp1ZDFRMWdRaWlzNUZTQWZ2QmErSEUvbmZyQnFhQVE9PQo="
+    }
+  },
+  "releaseNotes": {
+    "ru": [
+      "Telegram Web Proxy. Раньше на сервере был один общий доступ к Telegram. Теперь в разделе «Доступы» можно создать несколько персональных доступов и выдать каждому пользователю свои ссылки и QR-коды для MTProto и Telegram Web Proxy. Для каждого доступа можно задать срок действия, ограничить объём трафика или отключить его отдельно. Ссылки и QR-коды также доступны на веб-странице подписки. Для Telegram Web Proxy нужен настроенный HTTPS-домен.",
+      "HTTPS-прокси в XRay. Пригодится на рабочих компьютерах, где ограничена установка программ. Подключение можно настроить через браузерное расширение с поддержкой HTTPS-прокси и авторизации. Через прокси пойдёт трафик браузера. В Bandju можно выбрать порт, выдать каждому пользователю свой логин и пароль и задать срок действия и лимит трафика, как у доступа Telegram.",
+      "Keenetic (бета). Настраивать маршрутизацию домашней сети стало удобнее. В лаунчере можно импортировать профили AmneziaWG на роутер и назначать VPN-подключениям списки доменов и IP-адресов из каталога, по ссылке или вручную. Правила работают на самом роутере и применяются к подключённым устройствам. Через VPS можно направлять только выбранные сайты и сервисы. Так его IP используется там, где действительно нужен VPN.",
+      "Резервные копии. Добавили поддержку настроек и доступов Telegram и HTTPS-прокси.",
+      "Исправления. Исправили ранее обнаруженные ошибки.",
+      "Для новых возможностей Telegram и HTTPS-прокси обновите лаунчер и панель на VPS."
+    ],
+    "en": [
+      "Telegram Web Proxy. Previously, a server had one shared Telegram access profile. In Access, you can now create individual profiles and give each user their own MTProto and Telegram Web Proxy links and QR codes. Each profile can have an expiry date and a traffic limit, and can be disabled individually. The links and QR codes also appear on the subscription web page. Telegram Web Proxy requires a configured HTTPS domain.",
+      "HTTPS proxy in XRay. Useful on work computers where software installation is restricted. You can connect through a browser extension that supports HTTPS proxies and authentication. Browser traffic goes through the proxy. In Bandju, you can select the port, give each user their own username and password, and set an expiry date and a traffic limit just as with Telegram access.",
+      "Keenetic (beta). Home network routing is easier to set up. From the launcher, you can import AmneziaWG profiles to your router and assign domain and IP address lists to VPN connections from the catalog, from a link, or manually. The router applies these rules to connected devices. You can route only selected websites and services through the VPS, so its IP address is used where the VPN is needed.",
+      "Backups. Added support for Telegram and HTTPS proxy settings and access profiles.",
+      "Fixes. Fixed previously identified issues.",
+      "Update both the launcher and the panel on your VPS to use the new Telegram and HTTPS proxy features."
+    ]
+  },
+  "launcher": {
+    "version": "1.13.0",
+    "downloads": {
+      "macos": {
+        "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.0/Bandju-Panel_1.13.0_universal.dmg",
+        "sha256": "41cf7ed363f54f578be5ca02596f2cc6bda461356fc4bbcf92b4859c6136d245"
+      },
+      "windows": {
+        "url": "https://github.com/bandju/bandju-panel-releases/releases/download/v1.13.0/Bandju-Panel_1.13.0_windows_x64_setup.exe",
+        "sha256": "5f029321f6195d5b43afc853a171213bb97c57ee2b6fbea706ec346d1a1952a9"
+      }
+    },
+    "panelUpdateContract": 1
+  },
+  "panel": {
+    "version": "1.9.0",
+    "image": "ghcr.io/bandju/bandju-panel:1.9.0",
+    "stableImage": "ghcr.io/bandju/bandju-panel:stable",
+    "fallbackImages": [
+      "ghcr.dockerproxy.net/bandju/bandju-panel:1.9.0"
+    ],
+    "buildRef": "1.9.0+4600ec3",
+    "digest": "sha256:9b028ce978f4cc0b806ef3614a9ca15d3fc38fb5a1e4447763f8464f35d54183"
+  },
+  "panelUpdates": {
+    "contract": 1,
+    "panel": {
+      "version": "1.13.0",
+      "image": "ghcr.io/bandju/bandju-panel:1.13.0",
+      "stableImage": "ghcr.io/bandju/bandju-panel:stable",
+      "fallbackImages": [
+        "ghcr.dockerproxy.net/bandju/bandju-panel:1.13.0"
+      ],
+      "buildRef": "1.13.0+abdf4a6",
+      "digest": "sha256:ae7acccd7b6688f9c81bf454c4d144078062cd0a1de16d7349eb99d34a88475d"
+    }
+  },
+  "operationalConfig": {
+    "schemaVersion": 1,
+    "revision": 11,
+    "publishedAt": "2026-11-26T15:31:47Z",
+    "panelImageMirrorRegistries": [
+      "ghcr.dockerproxy.net"
+    ],
+    "runtimeImages": {
+      "routing-core": [
+        "ghcr.io/bandju/routing-core:test-20261013-amd64-isolation-6@sha256:27afa8c7c358bfd0e3e4785289267479ba8cd93d593f9fa65d6bae903fb6d050",
+        "ghcr.dockerproxy.net/bandju/routing-core:test-20261013-amd64-isolation-6@sha256:27afa8c7c358bfd0e3e4785289267479ba8cd93d593f9fa65d6bae903fb6d050"
+      ],
+      "probe-curl": [
+        "quay.io/curl/curl:8.12.1@sha256:84ec2a70279219a45d327ec1f2f112d019bc9dcdd0e19f1ba7689b646c2de0c2",
+        "docker.io/curlimages/curl:8.12.1@sha256:94e9e444bcba979c2ea12e27ae39bee4cd10bc7041a472c4727a558e213744e6"
+      ],
+      "domain-nginx": [
+        "docker.io/library/nginx:1.30.7-alpine@sha256:4d1d4ce08432dc7dfe4af762cb224ce6b5273ae878f41e020ea2425d02ea91a4",
+        "ghcr.io/bandju/runtime-nginx:1.30.7-alpine@sha256:4d1d4ce08432dc7dfe4af762cb224ce6b5273ae878f41e020ea2425d02ea91a4",
+        "ghcr.dockerproxy.net/bandju/runtime-nginx:1.30.7-alpine@sha256:4d1d4ce08432dc7dfe4af762cb224ce6b5273ae878f41e020ea2425d02ea91a4"
+      ],
+      "certbot": [
+        "docker.io/certbot/certbot:v5.6.0@sha256:0107d084c225631fc64a8313e19adb07275f7296fde338f7dfa93986c80b2e3e",
+        "ghcr.io/bandju/runtime-certbot:v5.6.0@sha256:0107d084c225631fc64a8313e19adb07275f7296fde338f7dfa93986c80b2e3e",
+        "ghcr.dockerproxy.net/bandju/runtime-certbot:v5.6.0@sha256:0107d084c225631fc64a8313e19adb07275f7296fde338f7dfa93986c80b2e3e"
+      ],
+      "gateway-haproxy": [
+        "docker.io/library/haproxy:2.9-alpine@sha256:3e29449a6beed63262e36104adf531b4e41b359f61937303f5ea8607987b3748",
+        "ghcr.io/bandju/runtime-haproxy:2.9-alpine@sha256:3e29449a6beed63262e36104adf531b4e41b359f61937303f5ea8607987b3748",
+        "ghcr.dockerproxy.net/bandju/runtime-haproxy:2.9-alpine@sha256:3e29449a6beed63262e36104adf531b4e41b359f61937303f5ea8607987b3748"
+      ],
+      "panel-python-base": [
+        "docker.io/library/python:3.12-alpine@sha256:6d43704baacd1bfbe7c295d7f13079d5d8104ed33568873133f8fc69980419df",
+        "ghcr.io/bandju/runtime-python:3.12-alpine@sha256:6d43704baacd1bfbe7c295d7f13079d5d8104ed33568873133f8fc69980419df",
+        "ghcr.dockerproxy.net/bandju/runtime-python:3.12-alpine@sha256:6d43704baacd1bfbe7c295d7f13079d5d8104ed33568873133f8fc69980419df"
+      ],
+      "mtproxy-debian-base": [
+        "docker.io/library/debian:bookworm-slim@sha256:7b140f374b289a7c2befc338f42ebe6441b7ea838a042bbd5acbfca6ec875818",
+        "ghcr.io/bandju/runtime-debian:bookworm-slim@sha256:7b140f374b289a7c2befc338f42ebe6441b7ea838a042bbd5acbfca6ec875818",
+        "ghcr.dockerproxy.net/bandju/runtime-debian:bookworm-slim@sha256:7b140f374b289a7c2befc338f42ebe6441b7ea838a042bbd5acbfca6ec875818"
+      ],
+      "amneziawg": [
+        "ghcr.io/bandju/amneziawg:latest@sha256:20d79b7818f91c376b3287b10c72e51669c2a15dbb65266f2dbd21ed649aaca7",
+        "ghcr.dockerproxy.net/bandju/amneziawg:latest@sha256:20d79b7818f91c376b3287b10c72e51669c2a15dbb65266f2dbd21ed649aaca7"
+      ],
+      "xray": [
+        "ghcr.io/xtls/xray-core:latest@sha256:592ec4d11f656db95598d01e76dbcc6e002d67360b96a5436500a938230f52c7",
+        "ghcr.dockerproxy.net/xtls/xray-core:latest@sha256:592ec4d11f656db95598d01e76dbcc6e002d67360b96a5436500a938230f52c7"
+      ],
+      "hysteria2": [
+        "ghcr.io/bandju/hysteria:v2.12.2@sha256:9725222899831fd80ca802c4f6984b5f6ad96672248a25dd7d8f781f5029f87c",
+        "docker.io/tobyxdd/hysteria:v2.12.2@sha256:9725222899831fd80ca802c4f6984b5f6ad96672248a25dd7d8f781f5029f87c",
+        "ghcr.dockerproxy.net/bandju/hysteria:v2.12.2@sha256:9725222899831fd80ca802c4f6984b5f6ad96672248a25dd7d8f781f5029f87c"
+      ],
+      "hysteria2-warp": [
+        "ghcr.io/xtls/xray-core:26.6.1@sha256:3943bddece5fab72308a4415917f0391917b7b81ddbf50708988b89e6e2bd213",
+        "ghcr.dockerproxy.net/xtls/xray-core:26.6.1@sha256:3943bddece5fab72308a4415917f0391917b7b81ddbf50708988b89e6e2bd213"
+      ],
+      "mtproxy": [
+        "ghcr.io/bandju/mtproxy:telemt-3.5.17@sha256:ec8ca3af96093de5e8d3b0d43b1ceaae43aff1fde66ea84a51413dcb1d93c194",
+        "ghcr.dockerproxy.net/bandju/mtproxy:telemt-3.5.17@sha256:ec8ca3af96093de5e8d3b0d43b1ceaae43aff1fde66ea84a51413dcb1d93c194"
+      ],
+      "panel-runtime-base": [
+        "ghcr.io/bandju/runtime-python:panel-ctx-af3cc00ec8bcf7f6dabc221c0d4ba86361b407fcd10c8cf4b9eba473bfb0a8a7@sha256:1d5e6894be5b5a2f0aea7cf7d6bc3a9dd8298d24d4e6ebf9dbe6cb512581a728",
+        "ghcr.dockerproxy.net/bandju/runtime-python:panel-ctx-af3cc00ec8bcf7f6dabc221c0d4ba86361b407fcd10c8cf4b9eba473bfb0a8a7@sha256:1d5e6894be5b5a2f0aea7cf7d6bc3a9dd8298d24d4e6ebf9dbe6cb512581a728"
+      ]
+    },
+    "publicIpv4Sources": [
+      "https://api.ipify.org",
+      "https://icanhazip.com",
+      "https://ifconfig.io/ip",
+      "https://ifconfig.me/ip"
+    ]
+  }
+}
